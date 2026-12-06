@@ -1,24 +1,39 @@
-# EXNO-6-DS-DATA VISUALIZATION USING SEABORN LIBRARY
+# Exp - 6 STUDENT ONLINE EXAM REGISTRATION SYSTEM
 
-# Aim:
-  To Perform Data Visualization using seaborn python library for the given datas.
+# AIM:
+ To develop the Online Examination System using Star UML.
 
-# EXPLANATION:
-Data visualization is the graphical representation of information and data. By using visual elements like charts, graphs, and maps, data visualization tools provide an accessible way to see and understand trends, outliers, and patterns in data.
+# SRS (Procedure):
+ To create an Online Examination Registration System software that will meet the needs of students and administrators by simplifying the process of exam       registration, payment, and confirmation. The system will help students with creating accounts, selecting exams, submitting registration forms, making secure payments, and downloading hall tickets, while allowing administrators to manage exam schedules, monitor registrations, and update database records efficiently.
 
-# Algorithm:
-STEP 1:Include the necessary Library.
+# DIAGRAMS:
 
-STEP 2:Read the given Data.
+# USE CASE DIAGRAM :
 
-STEP 3:Apply data visualization techniques to identify the patterns of the data.
+<img width="1030" height="952" alt="Screenshot 2026-12-03 110910" src="https://github.com/user-attachments/assets/1acced24-645f-4060-9618-d8f5ee6aa15c" />
 
-STEP 4:Apply the various data visualization tools wherever necessary.
+# CLASS DIAGRAM :
 
-STEP 5:Include Necessary parameters in each functions.
+<img width="930" height="922" alt="Screenshot 2026-12-03 110815" src="https://github.com/user-attachments/assets/0caa8c90-a292-498f-80a8-68d97fbb81c9" />
 
-# Coding and Output:
- Include the necessary coding and corresponding screenshots
+# COMMUNICTION DIAGRAM :
 
-# Result:
- Include your result here
+<img width="901" height="557" alt="Screenshot 2026-12-03 105931" src="https://github.com/user-attachments/assets/b7e8090c-d3d2-4efd-a741-8d0dd9a661a5" />
+
+# PACKAGE DIAGRAM :
+
+<img width="1043" height="595" alt="Screenshot 2026-12-03 105923" src="https://github.com/user-attachments/assets/988e9a90-9791-44fe-93e0-323b31f4fa05" />
+
+
+# ACTIVITY DIAGRAM :
+
+<img width="671" height="968" alt="Screenshot 2026-12-03 110830" src="https://github.com/user-attachments/assets/f2fea0d5-b315-425c-ab82-2238da4b0d70" />
+
+# SEQUENCE DIAGRAM : 
+
+<img width="1155" height="896" alt="Screenshot 2026-12-03 110839" src="https://github.com/user-attachments/assets/00fe85db-5669-46b4-9d9e-fad54a35c46e" />
+
+
+# RESULT:
+
+   Thus the project to develop Online Examination system was developed using Star UML Software is done successfully.
